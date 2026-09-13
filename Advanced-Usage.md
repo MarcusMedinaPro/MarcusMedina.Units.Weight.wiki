@@ -1,6 +1,6 @@
 # Advanced Usage
 
-Most of what there is to know about `MarcusMedina.Units.Weight` lives on the [API Reference](API-Reference) page. This page covers the parts that go beyond simple creation and conversion.
+Most of what there is to know about `MarcusMedina.Units.Weight` lives on the [API Reference](API-Overview) page. This page covers the parts that go beyond simple creation and conversion.
 
 ## Five unit systems, one type
 
